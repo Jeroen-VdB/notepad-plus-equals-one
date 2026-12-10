@@ -1,0 +1,6 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+IDI_APP ICON "../../PowerEditor/src/icons/npp.ico"
+1 24 "app.manifest"

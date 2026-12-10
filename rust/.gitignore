@@ -1,0 +1,4 @@
+/target
+/dist
+# The root .gitignore excludes *.lock; the lock file of an application is kept.
+!Cargo.lock
